@@ -1,0 +1,52 @@
+<Window x:Class="BdoKoreanPatcher.Desktop.ConfirmDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BDO Korean Patcher"
+        Icon="pack://application:,,,/Assets/app.ico"
+        Width="420"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource WindowBgBrush}"
+        Foreground="{StaticResource TextPrimaryBrush}"
+        FontFamily="Segoe UI, Malgun Gothic"
+        FontSize="12.5"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+
+    <Grid Margin="20,18,20,18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="TitleTextBlock"
+                   Grid.Row="0"
+                   FontSize="14"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource TextPrimaryBrush}"
+                   Margin="0,0,0,10" />
+
+        <TextBlock x:Name="MessageTextBlock"
+                   Grid.Row="1"
+                   Foreground="{StaticResource TextSecondaryBrush}"
+                   TextWrapping="Wrap"
+                   LineHeight="20"
+                   Margin="0,0,0,18" />
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="CancelBtn"
+                    Content="취소"
+                    Style="{StaticResource DarkButtonStyle}"
+                    IsCancel="True"
+                    Click="Cancel_Click"
+                    Margin="0,0,8,0" />
+            <Button x:Name="ConfirmBtn"
+                    Content="확인"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    IsDefault="True"
+                    Click="Confirm_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

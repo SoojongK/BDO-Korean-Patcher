@@ -1,0 +1,17 @@
+BDO Korean Patcher — Third-Party Notices & Acknowledgements
+===========================================================
+
+1. Original BDOKR-Patcher-Source (MIT License)
+   Copyright (c) 2020 E2Slayer
+   https://github.com/E2Slayer/BDOKR-Patcher-Source
+   The legacy file mapping and package acquisition workflow is modernized
+   from the original MIT-licensed Kesk/E2Slayer patcher design.
+
+2. Microsoft .NET 10 Runtime & WPF (MIT License)
+   Copyright (c) .NET Foundation and Contributors
+   Bundled as a self-contained Windows x64 runtime.
+
+3. Black Desert Online
+   Black Desert Online and all associated game assets are trademarks and
+   intellectual property of Pearl Abyss Corp. This utility is an independent
+   tool and includes no proprietary game assets.

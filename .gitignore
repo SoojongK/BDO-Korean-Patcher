@@ -1,0 +1,12 @@
+# Build outputs
+**/bin/
+**/obj/
+.vs/
+
+# Release artifacts & review archives
+dist/
+*.zip
+/BdoKoreanPatcher.exe
+
+# Nested original repository (preserved separately on disk)
+Original/
