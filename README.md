@@ -41,8 +41,4 @@
 
 ## Credits
 
-기존 Kesk 한글패치를 기반으로 제작했습니다.
-
-오랫동안 한글패치를 개발하고 유지해 주신 Kesk님께 감사드립니다.
-
 [Original Source](https://github.com/Jeong-Min-Cho/BDOKR-Patcher-Source)
